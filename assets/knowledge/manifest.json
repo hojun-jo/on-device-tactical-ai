@@ -1,0 +1,23 @@
+{
+  "pack_id": "army_doctrine_core_v1",
+  "generated_at": "2026-07-04T23:22:55.998628+00:00",
+  "documents": [
+    {
+      "doc_id": "arn18138_adp_1_01_final_web",
+      "title": "ARN18138_ADP 1-01 FINAL WEB",
+      "source_pdf": "ARN18138_ADP 1-01 FINAL WEB.pdf",
+      "page_count": 44,
+      "paragraph_count": 40,
+      "chunk_count": 39
+    },
+    {
+      "doc_id": "arn43323_adp_3_0_000_web_1",
+      "title": "ARN43323-ADP_3-0-000-WEB-1",
+      "source_pdf": "ARN43323-ADP_3-0-000-WEB-1.pdf",
+      "page_count": 71,
+      "paragraph_count": 66,
+      "chunk_count": 65
+    }
+  ],
+  "chunk_count": 104
+}
